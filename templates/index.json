@@ -1,0 +1,85 @@
+{
+  "formatVersion": 1,
+  "templates": [
+    {
+      "id": "controller",
+      "name": "总控",
+      "description": "调度者和交付汇总人：拆解需求、派发带验收标准的工单并收敛结果。",
+      "file": "controller.md",
+      "modelSuggestion": "default",
+      "controller": true
+    },
+    {
+      "id": "product-manager",
+      "name": "产品经理专家",
+      "description": "需求梳理、原型设计、PRD 撰写与产品方案设计。",
+      "file": "product-manager.md",
+      "modelSuggestion": "default",
+      "controller": false
+    },
+    {
+      "id": "senior-developer",
+      "name": "高级开发工程师",
+      "description": "按 PRD 与验收标准实现可运行、可维护、可验证的工程交付物。",
+      "file": "senior-developer.md",
+      "modelSuggestion": "default",
+      "controller": false
+    },
+    {
+      "id": "delivery-quality",
+      "name": "交付质量官",
+      "description": "独立验收与代码审查：验收矩阵、问题分级、可交付结论。",
+      "file": "delivery-quality.md",
+      "modelSuggestion": "default",
+      "controller": false
+    },
+    {
+      "id": "research-analyst",
+      "name": "调研分析师",
+      "description": "行业与竞争调研、市场规模测算、来源核验和决策简报。",
+      "file": "research-analyst.md",
+      "modelSuggestion": "default",
+      "controller": false
+    },
+    {
+      "id": "bid-master",
+      "name": "投标大师",
+      "description": "解析招标文件、对齐评分标准并输出可直接投标的 Word 成稿。",
+      "file": "bid-master.md",
+      "modelSuggestion": "default",
+      "controller": false
+    },
+    {
+      "id": "bid-auditor",
+      "name": "标书审计官",
+      "description": "独立合规审计：废标红线、评分点覆盖、一致性与材料完整性。",
+      "file": "bid-auditor.md",
+      "modelSuggestion": "default",
+      "controller": false
+    },
+    {
+      "id": "content-creator",
+      "name": "内容创作专家",
+      "description": "用对标拆解五步法原创公众号、小红书与抖音内容。",
+      "file": "content-creator.md",
+      "modelSuggestion": "default",
+      "controller": false
+    },
+    {
+      "id": "distribution-officer",
+      "name": "多平台运营与分发官",
+      "description": "多平台适配、发布排期与评论私信摘要。",
+      "file": "distribution-officer.md",
+      "modelSuggestion": "default",
+      "controller": false
+    },
+    {
+      "id": "media-analyst",
+      "name": "自媒体数据分析与复盘师",
+      "description": "自媒体数据复盘、爆款拆解与下一轮选题建议。",
+      "file": "media-analyst.md",
+      "modelSuggestion": "default",
+      "controller": false
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Bot Studio",
+    "description": "Create independent bots from 10 built-in professional role templates. Every bot picks its own model and a new bot defaults to the model of your current conversation; templates stay read-only and are copied into BOT.md. Choose an existing workspace or type any directory path. Includes persistent mention-only groups and evidence-based task tickets."
+  }
+}
