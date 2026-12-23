@@ -1,76 +1,76 @@
-﻿{
-    "name":  "dsh-bot-studio",
-    "version":  "0.6.1",
-    "license":  "MIT",
-    "keywords":  [
-                     "dsh",
-                     "dsh-plugin",
-                     "deepseek-harness",
-                     "deepseek",
-                     "bots",
-                     "multi-agent",
-                     "workspace"
-                 ],
-    "publishConfig":  {
-                          "access":  "public"
-                      },
-    "description":  "Bot Studio: a workspace-scoped bot roster with built-in role templates, switchable per-bot models, custom workspace paths, BOT.md personas, deletable @-mention groups, and evidence-based task tickets with controller tools.",
-    "type":  "module",
-    "main":  "lib/index.js",
-    "types":  "lib/index.d.ts",
-    "exports":  {
-                    ".":  {
-                              "types":  "./lib/index.d.ts",
-                              "default":  "./lib/index.js"
-                          },
-                    "./client":  "./lib/client.js",
-                    "./package.json":  "./package.json",
-                    "./locale/*.json":  "./locale/*.json",
-                    "./icon":  "./icon.svg"
-                },
-    "files":  [
-                  "lib/index.js",
-                  "lib/index.d.ts",
-                  "lib/service.js",
-                  "lib/templates.js",
-                  "lib/routes.js",
-                  "lib/client.js",
-                  "cordis.patch.yml",
-                  "locale/*.json",
-                  "templates/index.json",
-                  "templates/*.md",
-                  "README.md",
-                  "LICENSE",
-                  "icon.svg"
-              ],
-    "engines":  {
-                    "node":  "^22.19.0 || \u003e=24.0.0",
-                    "dsh":  "^0.3.0-rc.4"
-                },
-    "peerDependencies":  {
-                             "@deepseek-ai/cordis":  "~4.2.1"
-                         },
-    "peerDependenciesMeta":  {
-                                 "@deepseek-ai/cordis":  {
-                                                             "optional":  true
-                                                         }
-                             },
-    "devDependencies":  {
-                            "@deepseek-ai/cordis":  "~4.2.1"
-                        },
-    "dsh":  {
-                "bundle":  {
-                               "patch":  "./cordis.patch.yml"
-                           },
-                "client":  {
-                               "platform":  "web",
-                               "immediately":  true,
-                               "inject":  [
-                                              "@deepseek-ai/dsh-client-locale",
-                                              "@deepseek-ai/dsh-client-ui-layout",
-                                              "@deepseek-ai/dsh-client-ui-sidebar",
-                                              "@deepseek-ai/dsh-client-ui-workspace"
-                                          ]
-                           }
-            }
+{
+  "name": "dsh-bot-studio",
+  "version": "0.6.2",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "bots",
+    "multi-agent",
+    "workspace"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "Bot Studio: a workspace-scoped bot roster with built-in role templates, switchable per-bot models, custom workspace paths, BOT.md personas, deletable @-mention groups, and evidence-based task tickets with controller tools.",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/index.d.ts",
+    "lib/service.js",
+    "lib/templates.js",
+    "lib/routes.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "templates/index.json",
+    "templates/*.md",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.1"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "~4.2.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
 }
