@@ -2,7 +2,9 @@
 
 > DSH 侧栏里的显示名是「Bot 工作室」。npm 包名 `dsh-bot-studio`。
 
-DeepSeek Harness（DSH）的「Bot 工作室」插件。v0.6.1 提供工作区级的 **Bot 名册、10 个预设 Bot 模板、逐 Bot 模型切换、自定义工作区路径、单聊、可删除的持久群聊与工单状态机**。
+DeepSeek Harness（DSH）的「Bot 工作室」插件。v0.7.0 提供工作区级的 **Bot 名册、10 个预设 Bot 模板、逐 Bot 模型切换、自定义工作区路径、单聊、可删除的持久群聊与工单状态机**。
+
+兼容 DSH `0.3.0-rc.4` 与 `0.4.0-rc.1`：插件同时读取旧版 `Workspace.path` 与 0.4 的 `workspaceRegistry.environments.mainDirectory()`，因此升级 DSH 后无需迁移数据；`.bot-studio/` 仍位于工作区主目录。
 
 ## 安装
 
